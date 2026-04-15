@@ -1,0 +1,9 @@
+1. Download Ngrok app
+
+2. run ngrok app
+
+3. Copy/paste this token
+ngrok config add-authtoken 2sNK8RDXqdowoWjG1fmESn7ia10_6EPf6yrp6GHata4DjghHF
+
+4. Copy/paste to start the tunnel endpoint
+ngrok http --url=lamb-free-smoothly.ngrok-free.app 80
